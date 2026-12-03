@@ -1,24 +1,6 @@
 #include <string>
 #include <vector>
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -33,19 +15,17 @@ void is_even() {
 }
 
 extern "C" int golden_hollow();
-extern "C" void cobalt_ripple();
-extern "C" void amber_fjord();
-extern "C" void cobalt_meadow();
-extern "C" void gentle_marble();
+extern "C" void verdant_hollow();
+extern "C" void misty_crescent();
+extern "C" void quiet_crescent();
+extern "C" void cedar_meadow();
 
 int main() {
-    least_multiple();
-    text_length();
     count_zeros();
     is_even();
-    cobalt_ripple();
-    amber_fjord();
-    cobalt_meadow();
-    gentle_marble();
+    verdant_hollow();
+    misty_crescent();
+    quiet_crescent();
+    cedar_meadow();
     return golden_hollow();
 }
